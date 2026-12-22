@@ -9,11 +9,11 @@ credits_data = pd.read_csv('./datasets/tmdb_5000_credits.csv')
 #Merging both datasets
 movies = pd.merge(credits_data.drop(columns='title'), movies_data, on='movie_id', validate='one_to_one')
 
-features = ['keywords','genres','cast','crew']
+features = ['keywords','genres','cast']
 
 #Function that combines all values into one string
 def combined_features(row):
-    return row['keywords']+" "+row['genres']+" "+row['cast']+" "+row['crew']
+    return row['keywords']+" "+row['genres']+" "+row['cast']
 
 movies["combined_features"] = movies.apply(combined_features, axis=1)
 
