@@ -7,6 +7,10 @@ In this project I have used two different datasets (movies and credits) with dat
 
 URL: [You can find it here](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
 
+# Requirements
+
+Python 3.11 or newer
+
 # Getting access
 
 You need to clone the repository.
@@ -22,5 +26,17 @@ pip install pandas
 python -m pip install scikit-learn
  ```
 
+# Usage
+
 After doing this you need to run the code.
+
+```bash
+python src/recommendation.py
+```
+
+Enter a movie title exactly as it appears in the dataset.
+
+### Example
+
+
 
