@@ -17,6 +17,7 @@ You need to clone the repository.
 
 ```bash
 git clone https://github.com/jakub-przybylski/Movie_Recommender.git
+cd Movie_Recommender
  ```
 
 Then install pandas and scikit-learn
@@ -37,6 +38,11 @@ python src/recommendation.py
 Enter a movie title exactly as it appears in the dataset.
 
 ### Example
-
-
-
+```text
+Enter the movie you like and search for similar movies: Toy Story
+Toy Story 2
+Frankenweenie
+Monsters, Inc.
+Bolt
+The Boxtrolls
+```
