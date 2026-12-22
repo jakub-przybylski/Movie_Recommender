@@ -12,10 +12,6 @@ movies.dropna(inplace = True)
 
 features = ['keywords','genres','cast','crew']
 
-#In this function the values from 'features' will be connected into one string
-
-def combineToString(row):
-    return "row['keywords']+" "+row['genres']+" "+row['cast']+" "+row['crew']"
 
 
 
