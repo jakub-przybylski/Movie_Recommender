@@ -46,3 +46,8 @@ Monsters, Inc.
 Bolt
 The Boxtrolls
 ```
+
+# Author
+
+* Jakub Przybylski
+* jakubprzybylski676@gmail.com
