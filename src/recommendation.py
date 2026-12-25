@@ -28,11 +28,16 @@ def getTitle(index):
     return movies[movies.index == index]["title"].values[0]
 
 def getIndex(title):
-    return movies[movies.title == title].index[0]
+    titles = movies.title.str.replace(" ","").str.lower()
+    matches = movies.index[titles == title]
+    if len(matches) == 0:
+        raise ValueError("There is no such movie in the database")
+    return matches[0]
 
 
 user_likes = input("Enter the movie you like and search for similar movies: ")
-movie_index = getIndex(user_likes)
+users_title = user_likes.replace(" ","").lower()
+movie_index = getIndex(users_title)
 similar_movies = list(enumerate(cosine_sim[movie_index]))
 
 sorted_movies = sorted(similar_movies, key=lambda x: x[1], reverse=True)
