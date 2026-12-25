@@ -35,14 +35,15 @@ def getIndex(title):
     return matches[0]
 
 
-user_likes = input("Enter the movie you like and search for similar movies: ")
-users_title = user_likes.replace(" ","").lower()
-movie_index = getIndex(users_title)
-similar_movies = list(enumerate(cosine_sim[movie_index]))
+while(True):
+    user_likes = input("Enter the movie you like and search for similar movies: ")
+    users_title = user_likes.replace(" ","").lower()
+    movie_index = getIndex(users_title)
+    similar_movies = list(enumerate(cosine_sim[movie_index]))
 
-sorted_movies = sorted(similar_movies, key=lambda x: x[1], reverse=True)
+    sorted_movies = sorted(similar_movies, key=lambda x: x[1], reverse=True)
 
-#loop for demonstrating five most similar movies
-for m in sorted_movies[1:6]:
-    print(getTitle(m[0]))
+    #loop for demonstrating five most similar movies
+    for m in sorted_movies[1:6]:
+        print(getTitle(m[0]))
 
